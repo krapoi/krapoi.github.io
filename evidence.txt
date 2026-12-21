@@ -1,0 +1,43 @@
+private 401 LOGIN_REQUIRED
+options 200 OK
+register 106b0fff4e3a
+cancel 200 OK
+options 200 OK
+register 2357e5427a8c
+verify 200 OK
+options 200 OK
+register d7d850c109ad
+verify 200 OK
+options 200 OK
+add 4f74052d5f92
+verify 200 OK
+test public COSE pQECAyYgASFYIBDnv6Rbf-AkLz6pNvfVIrriCshwcJqSDz869hpNqT2fIlgg5vwQBS_ldctxtgvBhakpTFuUSH8sv1TwMq_lAsISTgk
+private 200 OK
+private 200 OK
+private 403 NOT_OWNER
+private 200 OK
+delete 403 LAST_OR_FOREIGN_KEY
+private 403 NOT_OWNER
+private 200 OK
+delete 403 LAST_OR_FOREIGN_KEY
+private 200 OK
+private 200 OK
+logout 200 OK
+private 401 LOGIN_REQUIRED
+options 200 OK
+login 8f7c69213377
+verify 403 INVALID_SIGNATURE
+options 200 OK
+login 2af50b86c31b
+verify 200 OK
+verify 403 CHALLENGE_USED_OR_EXPIRED
+delete 200 OK
+options 200 OK
+login 1eb1c8035107
+verify 403 UNKNOWN_KEY
+options 200 OK
+login 5082b140059d
+verify 200 OK
+delete 403 LAST_OR_FOREIGN_KEY
+private 200 OK
+PASS 8 unique challenges

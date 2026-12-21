@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "@simplewebauthn/server": "^13.3.3",
+    "@simplewebauthn/browser": "^13.3.0",
+    "esbuild": "~0.25.12"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test.mjs"
+  }
+}
