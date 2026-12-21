@@ -1,0 +1,19 @@
+﻿결과물 URL
+https://studio-passkey-t08.nurturingopal32.chatgpt.site/
+
+소스 저장소 URL
+https://github.com/krapoi/krapoi.github.io/commit/46300563b9af7e355fe3cd24100e2707e0f2630b
+
+재현·통과 확인 4가지
+어디로 가나요: https://studio-passkey-t08.nurturingopal32.chatgpt.site/ 에 접속합니다.
+무엇을 하나요(3단계 이내): ① 로그인 없이 소개와 활동을 확인합니다. ② 비공개 보관함을 열어 잠금 상태를 확인합니다. ③ 같은 시크릿 창에서 https://studio-passkey-t08.nurturingopal32.chatgpt.site/api/private 를 직접 엽니다.
+무엇이 보이면 통과: 공개 소개는 바로 열리고 비공개 메모는 보이지 않습니다. 직접 요청은 HTTP 401과 {"error":"LOGIN_REQUIRED"}를 반환합니다. 첨부 설명서에는 인증 후 본인 자료 조회 성공과 계정 간 접근 차단, 챌린지 재사용 및 삭제한 키의 로그인 거절 결과를 정리했습니다.
+안 될 때: 첫 화면에서 로그인을 요구하거나 인증 없이 메모가 표시되거나 비공개 자료 요청이 200으로 성공하면 실패입니다.
+
+AI와 내 판단 3줄
+AI에게 맡긴 일: 기존 소개 페이지에 WebAuthn 등록·로그인, 서버 서명 검증, 계정별 자료 조회와 패스키 관리 기능을 구현하고 가상 인증기로 접근 차단을 검사하도록 했습니다.
+내가 판단한 일: 과제 1의 소개 페이지를 확장하기로 했습니다. Android에서 같은 계정에 패스키 두 개를 직접 등록하고 하나를 삭제한 뒤 남은 키로 다시 로그인했습니다.
+AI 말을 안 들은 일: PC에서 Windows Hello로 등록하는 방법을 제안받았지만 USB 보안 키를 요구하는 화면만 나와 Android에서 직접 등록했습니다.
+
+첨부 파일
+T08-패스키-인증구현설명서.pdf
